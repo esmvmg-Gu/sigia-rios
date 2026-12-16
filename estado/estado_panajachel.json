@@ -3,9 +3,9 @@
   "altura": null,
   "hora": 0,
   "pin": null,
-  "offline": false,
-  "caida_desde": null,
-  "aviso_offline": 1794822930.58264,
+  "offline": true,
+  "caida_desde": 1797443235,
+  "aviso_offline": 1797459892.7659,
   "aviso_camara": 1795207568.71164,
   "aviso_picos": 0,
   "aviso_lluvia": 0
